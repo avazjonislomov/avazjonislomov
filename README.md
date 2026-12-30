@@ -1,8 +1,8 @@
 # Hi, I'm Avazjon Islomov
 
-Software engineer from Uzbekistan. I write code in C++, Java and Python, and explain software engineering in plain Uzbek at **avaz.dev**.
+Software engineer from Uzbekistan. I write code in C++, Java and Python.
 
-Open to internships, junior roles and projects.
+Open to internships, middle roles and projects.
 
 ## Tech
 
