@@ -71,7 +71,6 @@ const LINKS=[
 ];
 const $=s=>document.querySelector(s),clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 const move=document.documentElement.classList.contains('js');
-$('#yr').textContent=new Date().getFullYear();
 LINKS.forEach(([name,icon,url])=>{
   const a=document.createElement('a'),i=document.createElement('i');
   i.className='bi bi-'+icon;i.setAttribute('aria-hidden','true');
